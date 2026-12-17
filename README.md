@@ -18,7 +18,7 @@ Backend & Applied AI Engineer (B.Tech '28, OUTR Bhubaneswar) focused on **concur
 | **[TerraQuest](https://github.com/rishii-hub/terraquest)** | Java 21, Spring Boot 3, PostGIS, Redis, Docker, R2 | Open-source geography platform with an offline panorama harvesting pipeline proxied through Cloudflare R2, PostGIS country-quota sampling, and Testcontainers PostgreSQL CI. |
 | **[mcp-tripwire](https://github.com/rishii-hub/mcp-tripwire)** | Python, Model Context Protocol (MCP) | Transparent MCP proxy & safety-testing CI harness for AI agents. Auto-generates adversarial tool-call scenarios, classifies failures against the MAST taxonomy, and gates CI on prompt regressions (`54.5% → 18.2%` detected across 11 scenarios). |
 | **[Crest](https://github.com/rishii-hub/crest)** ★ 47 | C#, .NET, WPF, GitHub Actions | Native, open-source Dynamic Island / MacBook notch for Windows 11 with zero telemetry — shipped across 13 releases (`v1.8.2`) with widgets, media controls, Spotlight search, and automated packaging. |
-| **[Real-Time Lane Detection](https://github.com/rishii-hub/realtime-lane-detection)** ★ 23 | Python, OpenCV, FastAPI, React | Real-time lane boundary detection across webcam, video, and IP camera streams — rebuilt in v2 with a curve-following pipeline, FastAPI MJPEG streaming + telemetry backend, CLI, and React UI. |
+| **[Real-Time Lane Detection](https://github.com/rishii-hub/realtime-lane-detection)** ★ 41 | Python, OpenCV, FastAPI, React | Real-time lane boundary detection across webcam, video, and IP camera streams — rebuilt in v2 with a curve-following pipeline, FastAPI MJPEG streaming + telemetry backend, CLI, and React UI. |
 
 ---
 
