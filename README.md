@@ -1,4 +1,4 @@
-### Hi, Rishi
+### Hi, I'm Rishi
 
 Backend & Applied AI Engineer (B.Tech '28, OUTR Bhubaneswar) focused on **concurrency correctness, database-backed systems, and reliable AI tooling**.
 
