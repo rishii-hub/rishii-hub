@@ -1,6 +1,6 @@
 ### Hi, I'm Rishi
 
-Backend & Applied AI Engineer (B.Tech '28, OUTR Bhubaneswar) focused on **concurrency correctness, database-backed systems, and reliable AI tooling**.
+Backend & Applied AI Engineer focused on **concurrency correctness, database-backed systems, and reliable AI tooling**.
 
 - **Production work:** Contract Software Engineer at **Black Panther Fanworks** (Remote) — pre-execution database migration safety reviews, concurrent request-deduplication caching, and live platform fixes.
 - **Currently building:** Containerized **FastAPI + Docker Hybrid RAG** pipelines with automated evaluation suites, alongside PyTorch and Transformer internals.
